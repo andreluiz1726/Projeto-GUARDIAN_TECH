@@ -1,0 +1,6 @@
+{
+  "name": "GUARDIAN TECH",
+  "description": "A mais avançada rede satelital e plataforma tecnológica para acompanhamento em tempo real, monitoramento e contratação de cuidadores parceiros certificados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
